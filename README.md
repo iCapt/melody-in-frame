@@ -14,7 +14,7 @@ My real Your Melody, framed with care: the eight notes on a treble staff, their 
 MAKEFUN_OUTPUT_DIR=out node main.ts
 ```
 
-Writes the image (1024×1024 PNG, 64,560 bytes) to `out/entry.png`.
+Writes the image (1024×1024 PNG, 66,827 bytes) to `out/entry.png`.
 
 ---
 
